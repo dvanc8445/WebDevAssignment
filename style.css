@@ -1,0 +1,11 @@
+.jumbotron{
+    height:250px;
+    background-color:#333;
+    color:#fff;
+}
+
+.thumbnail{
+    height:100%;
+    width:100%;
+}
+
